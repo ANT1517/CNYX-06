@@ -1,0 +1,8 @@
+POST http://localhost:4000/api/ai/consequence
+Content-Type: application/json
+
+{
+  "simId": "b9c1b6c1-6c84-436f-bda9-0e5b39cee4af",
+  "actorId": "b3cf17ae-7ba8-4626-a043-ba5ee9cd9c6e",
+  "userAction": "Try to continue after bankruptcy"
+}
